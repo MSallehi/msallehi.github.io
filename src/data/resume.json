@@ -1,0 +1,303 @@
+{
+  "personalInfo": {
+    "name": "محمد صالحی",
+    "englishName": "Mohammad Salehi",
+    "title": "Full Stack Developer",
+    "email": "mohamad.salehi.dev@gmail.com",
+    "phone": "(+98) 9351008714",
+    "address": "تهران، خیابان بختیاری (سی متری جی)، خیابان سادات، خیابان قاسمی، پلاک 16، واحد 3",
+    "birthDate": "1373/10/01",
+    "maritalStatus": "مجرد",
+    "militaryStatus": "معاف",
+    "photoUrl": "https://z-cdn-media.chatglm.cn/files/8a3ee7ff-60a0-464f-b146-8cf7285a45b5.jpg?auth_key=1865286432-2b0c53ddf1ee4009ab2b92003f73b2a4-0-fb47694091e154a92e316ff6b8bf5e75",
+    "social": {
+      "github": "MSallehi",
+      "linkedin": "mohammad-salehi-dev"
+    }
+  },
+  "summary": "Full Stack Developer با تجربه ای بیش از 8 سال در توسعه و طراحی وب سایت ها. مسلط به زبان های برنامه نویسی مانند JavaScript، Php، HTML و CSS و دارای تجربه کار با فریمورک های مختلف مانند React ،Laravel و توسعه دهنده وردپرس، توانایی حل مشکلات و بهینه سازی عملکرد در سمت frontend و backend را دارم. علاقمند به یادگیری و استفاده از تکنولوژی های نوین در توسعه نرم افزار.",
+  "skills": {
+    "programming": ["PHP", "Laravel", "HTML", "CSS", "JavaScript"],
+    "frameworks": ["VueJs", "ReactJS", "WordPress", "NextJs", "Git"],
+    "databases": ["MySQL"],
+    "tools": ["Tailwind", "Docker"],
+    "other": ["Python", "Django"],
+    "languages": {
+      "english": "متوسط"
+    }
+  },
+  "experience": [
+    {
+      "position": "Senior Wordpress Developer",
+      "company": "صرافی ارز دیجیتال ایکس پی",
+      "location": "تهران",
+      "period": "اردیبهشت ۱۴۰۴ - اکنون",
+      "achievements": [
+        "توسعه سایت صرافی ارز دیجیتال ایکس پی (https://xpay.co)",
+        "بهینه سازی سرعت بارگذاری وب سایت صرافی ارز دیجیتال",
+        "Api ری فکتور کردن تمام قیمت ارزها (https://xpay.co/coin/tether :نمونه)",
+        "طراحی و پیاده سازی ماشین حساب ارزها و جدول های ارز",
+        "تحلیل و حل مشکلات فنی وب سایت ها و ارائه راه حل های مؤثر در زمان مناسب",
+        "طراحی و پیاده سازی کمپین گردونه شانس (https://xpay.co/spin2win)"
+      ]
+    },
+    {
+      "position": "Senior Wordpress Developer",
+      "company": "دفتر مرکزی اسنپ",
+      "location": "تهران",
+      "period": "فروردین ۱۴۰۱ - اسفند ۱۴۰۳",
+      "achievements": [
+        "طراحی و توسعه سایت باشگاه رانندگان اسنپ (https://club.snapp.ir)",
+        "طراحی و پیاده سازی پنل فروشندگان برای پروموترهای اسنپ"
+      ]
+    },
+    {
+      "position": "Senior Wordpress Developer",
+      "company": "سایت ژاکت",
+      "location": "تهران",
+      "period": "اردیبهشت ۱۳۹۸ - اسفند ۱۴۰۰",
+      "achievements": [
+        "طراحی و پیاده سازی پلاگین برای ژاکت",
+        "سرپرست تیم فنی و توسعه دهنده وردپرس"
+      ]
+    },
+    {
+      "position": "سرپرست تیم فنی و توسعه دهنده وردپرس",
+      "company": "آژانس دیجیتال مارکتینگ آرین",
+      "location": "تهران",
+      "period": "آبان ۱۳۹۷ - فروردین ۱۳۹۸",
+      "achievements": [
+        "طراحی و پیاده سازی وب سایت آرین (https://arian.agency)",
+        "طراحی و پیاده سازی 80 درصد از نمونه کارهای داخل وب سایت"
+      ]
+    },
+    {
+      "position": "طراح و توسعه وب",
+      "company": "گروه مهندسی مهر",
+      "location": "تهران",
+      "period": "خرداد ۱۳۹۳ - خرداد ۱۳۹۵",
+      "achievements": [
+        "طراحی و توسعه وب سایت های داینامیک با استفاده از JavaScript و HTML، CSS",
+        "تجربه کار با فریمورک های محبوب مانند jQuery و Bootstrap",
+        "بهبود عملکرد سایت ها و بهینه سازی آنها برای موتورهای جستجو"
+      ]
+    },
+    {
+      "position": "سرپرست تیم فنی و توسعه دهنده وردپرس",
+      "company": "وب جستجو",
+      "location": "تهران",
+      "period": "خرداد ۱۳۹۳ - فروردین ۱۳۹۷",
+      "achievements": [
+        "رهبری تیم فنی برای توسعه و پیاده سازی وب سایت های بسیار پیچیده با استفاده از وردپرس",
+        "طراحی و اجرای بهینه سازی های مرتبط با سئو وردپرس برای افزایش رتبه سایت ها در موتورهای جستجوی اینترنتی",
+        "حل مشکلات فنی و برنامه نویسی برای بهبود عملکرد وردپرس و افزونه های مختلف آن"
+      ]
+    },
+    {
+      "position": "طراحی وب",
+      "company": "آریانا سیستم",
+      "location": "تهران",
+      "period": "فروردین ۱۳۹۳ - اردیبهشت ۱۳۹۴",
+      "achievements": [
+        "طراحی سایت های وب برای شرکت های بزرگ و کوچک",
+        "بهینه سازی تجربه کاربری و رابط کاربری در طرح های وب",
+        "توانایی ارتقاء و به روزرسانی سایت ها بر اساس نیازهای کاربران"
+      ]
+    },
+    {
+      "position": "IT کارشناس مسئول",
+      "company": "سرای محلات شهرداری منطقه 7 و 8",
+      "location": "تهران",
+      "period": "فروردین ۱۳۹۱ - اردیبهشت ۱۳۹۳",
+      "achievements": [
+        "مدیریت و پشتیبانی شبکه های کامپیوتری در دفتر اصلی شرکت با بیش از 100 کاربر فعال",
+        "پیاده سازی و نگهداری سیستم های مانیتورینگ برای جلوگیری از وقوع قطعی و اختلالات در شبکه",
+        "تجهیز و نصب سرورهای جدید برای بهبود عملکرد و افزایش سرعت دسترسی به سیستم های شرکت"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "degree": "کارشناسی کامپیوتر نرم افزار",
+      "institution": "دانشگاه فنی و حرفه ای سما",
+      "location": "تهران",
+      "period": "۱۳۹۰ - ۱۳۹۴",
+      "gpa": "16.25"
+    }
+  ],
+  "certificates": [
+    {
+      "name": "دوره برنامه نویسی Php",
+      "institution": "مجتمع فنی تهران"
+    },
+    {
+      "name": "دوره برنامه نویسی لاراول",
+      "institution": "مجتمع فنی تهران"
+    },
+    {
+      "name": "دوره ReactJs",
+      "institution": "مجتمع فنی تهران"
+    },
+    {
+      "name": "دوره پایتون مقدماتی",
+      "institution": "مجتمع فنی تهران",
+      "date": "مرداد ۱۴۰۴"
+    }
+  ],
+  "projects": [
+    {
+      "name": "پکیج تشخیص آی پی",
+      "client": "شخصی",
+      "description": "A PHP package to restrict access based on user's country/IP location - Works with Laravel, WordPress, and pure PHP",
+      "link": "https://packagist.org/packages/msallehi/php-geolocation"
+    },
+    {
+      "name": "صرافی ارز دیجیتال ایکس پی",
+      "client": "ایکس پی",
+      "description": "توسعه سایت صرافی ارز دیجیتال",
+      "link": "https://xpay.co"
+    },
+    {
+      "name": "طراحی و پیاده سازی کمپین گردونه ایکس پی",
+      "client": "ایکس پی",
+      "description": "کمپین گردونه شانس برای صرافی ارز دیجیتال ایکس پی",
+      "link": "https://xpay.co/spin2win"
+    },
+    {
+      "name": "باشگاه رانندگان اسنپ",
+      "client": "اسنپ",
+      "description": "طراحی و توسعه سایت باشگاه رانندگان اسنپ",
+      "link": "https://club.snapp.ir"
+    },
+    {
+      "name": "پرتال پرموکلاب اسنپ",
+      "client": "اسنپ",
+      "description": "طراحی و پیاده سازی پنل فروشندگان برای پروموترهای اسنپ",
+      "link": "https://club.snapp.ir/promoclub"
+    },
+    {
+      "name": "طراحی و پیاده سازی بلاگ اسنپ",
+      "client": "اسنپ",
+      "description": "توسعه بلاگ رسمی اسنپ",
+      "link": "https://snapp.ir/blog"
+    },
+    {
+      "name": "طراحی و پیاده سازی پلاگین",
+      "client": "ژاکت",
+      "description": "افزونه درگاه پرداخت سامان با همکاری بانک سامان و ژاکت",
+      "link": "https://www.zhaket.com/store/web/sep/products"
+    },
+    {
+      "name": "domino افزونه ورود و ثبت نام دومینو | پلاگین",
+      "client": "ژاکت",
+      "description": "افزونه ورود و ثبت نام دومینو",
+      "link": "https://www.zhaket.com/web/domino-wordpress-plugin"
+    },
+    {
+      "name": "Domino Pay | افزونه جامع درگاه پرداخت دومینوپی",
+      "client": "ژاکت",
+      "description": "افزونه جامع درگاه پرداخت",
+      "link": "https://www.zhaket.com/web/doominopay-plugin"
+    },
+    {
+      "name": "z-link افزونه زد لینک | پلاگین لینک ساز",
+      "client": "ژاکت",
+      "description": "پلاگین لینک ساز",
+      "link": "https://www.zhaket.com/web/z-link-wordpress-plugin"
+    },
+    {
+      "name": "Dominokit | افزونه دومینوکیت",
+      "client": "ژاکت",
+      "description": "افزونه دومینوکیت",
+      "link": "https://wordpress.org/plugins/dominokit"
+    },
+    {
+      "name": "سوفا مبل (لاراول)",
+      "client": "",
+      "description": "توسعه سایت با لاراول",
+      "link": "https://sofamobl.com"
+    },
+    {
+      "name": "ماهکس",
+      "client": "",
+      "description": "توسعه سایت",
+      "link": "https://mahex.com"
+    },
+    {
+      "name": "پیتکو",
+      "client": "",
+      "description": "توسعه سایت",
+      "link": "https://pitshco.com"
+    },
+    {
+      "name": "healtha",
+      "client": "",
+      "description": "توسعه سایت",
+      "link": "https://healtha.health"
+    },
+    {
+      "name": "کلاسینار",
+      "client": "",
+      "description": "توسعه سایت",
+      "link": "https://classinar.ir"
+    },
+    {
+      "name": "بافوم",
+      "client": "",
+      "description": "توسعه سایت",
+      "link": "https://baafoam.com"
+    },
+    {
+      "name": "دیجی کودک",
+      "client": "",
+      "description": "توسعه سایت",
+      "link": "https://digikodak.com"
+    },
+    {
+      "name": "ایران فان",
+      "client": "",
+      "description": "توسعه سایت",
+      "link": "https://www.iran-fun.ir"
+    },
+    {
+      "name": "خیریه شعف",
+      "client": "",
+      "description": "توسعه سایت",
+      "link": "https://shaaf-charity.ir"
+    },
+    {
+      "name": "Raha Foundation",
+      "client": "",
+      "description": "توسعه سایت",
+      "link": "https://rahafoundation.org"
+    },
+    {
+      "name": "هنگ کنگ فوم",
+      "client": "",
+      "description": "توسعه سایت",
+      "link": "https://hongkongfoam.com"
+    },
+    {
+      "name": "آژانس دیجیتال مارکتینگ آرین",
+      "client": "",
+      "description": "طراحی و پیاده سازی وب سایت",
+      "link": "https://arian.agency"
+    },
+    {
+      "name": "جمله بازار (لاراول)",
+      "client": "",
+      "description": "توسعه سایت با لاراول",
+      "link": "https://www.jomlahbazar.com"
+    }
+  ],
+  "honors": [
+    {
+      "title": "عضو کارگروه فناوری و اطلاعات کانون جوانان شهرداری تهران",
+      "date": "فروردین ۱۳۹۱"
+    },
+    {
+      "title": "عضو گروه برنامه نویسی مجله همیشه بهار",
+      "date": "فروردین ۱۳۹۲"
+    }
+  ]
+}
