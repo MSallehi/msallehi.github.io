@@ -1,0 +1,43 @@
+@font-face {
+  font-family: "Dot4";
+  src: url("./dot4/woff2/IRANSansX-RegularD4.woff2") format("woff2"),
+    url("./dot4/woff/IRANSansX-RegularD4.woff") format("woff");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Dot4";
+  src: url("./dot4/woff2/IRANSansX-ExtraBlackD4.woff2") format("woff2"),
+    url("./dot4/woff/IRANSansX-ExtraBlackD4.woff") format("woff");
+  font-weight: 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Dot4";
+  src: url("./dot4/woff2/IRANSansX-BlackD4.woff2") format("woff2");
+  font-weight: 800;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Dot4";
+  src: url("./dot4/woff2/IRANSansX-DemiBoldD4.woff2") format("woff2"),
+    url("./dot4/woff/IRANSansX-DemiBoldD4.woff") format("woff");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Dot4";
+  src: url("./dot4/woff2/IRANSansX-MediumD4.woff2") format("woff2"),
+    url("./dot4/woff/IRANSansX-MediumD4.woff") format("woff");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}

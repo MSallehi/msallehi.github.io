@@ -7,7 +7,8 @@ module.exports = {
   theme: {
     extend: {
       fontFamily: {
-        'vazir': ['Vazirmatn', 'sans-serif'],
+        'dot4': ['Dot4', 'sans-serif'],
+        'sans': ['Dot4', 'sans-serif'],
       },
       colors: {
         primary: {
