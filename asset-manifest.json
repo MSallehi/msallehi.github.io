@@ -1,13 +1,22 @@
 {
   "files": {
-    "main.css": "/static/css/main.771e5947.css",
+    "main.css": "/static/css/main.71e2ebdc.css",
     "main.js": "/static/js/main.fc76a7ec.js",
+    "static/media/IRANSansX-MediumD4.woff": "/static/media/IRANSansX-MediumD4.c7cc00424a61def0c40b.woff",
+    "static/media/IRANSansX-DemiBoldD4.woff": "/static/media/IRANSansX-DemiBoldD4.efab099398e3975582f2.woff",
+    "static/media/IRANSansX-ExtraBlackD4.woff": "/static/media/IRANSansX-ExtraBlackD4.6940affe430ceb0637ab.woff",
+    "static/media/IRANSansX-RegularD4.woff": "/static/media/IRANSansX-RegularD4.7904a1685e41c3b41ee6.woff",
+    "static/media/IRANSansX-MediumD4.woff2": "/static/media/IRANSansX-MediumD4.14dcdb29312f6285f074.woff2",
+    "static/media/IRANSansX-DemiBoldD4.woff2": "/static/media/IRANSansX-DemiBoldD4.f697cb4576cfb15b35ca.woff2",
+    "static/media/IRANSansX-ExtraBlackD4.woff2": "/static/media/IRANSansX-ExtraBlackD4.a6202fe110d1c3c75efc.woff2",
+    "static/media/IRANSansX-RegularD4.woff2": "/static/media/IRANSansX-RegularD4.741e24349752d30805fd.woff2",
+    "static/media/IRANSansX-BlackD4.woff2": "/static/media/IRANSansX-BlackD4.2190a13f21856da1538a.woff2",
     "index.html": "/index.html",
-    "main.771e5947.css.map": "/static/css/main.771e5947.css.map",
+    "main.71e2ebdc.css.map": "/static/css/main.71e2ebdc.css.map",
     "main.fc76a7ec.js.map": "/static/js/main.fc76a7ec.js.map"
   },
   "entrypoints": [
-    "static/css/main.771e5947.css",
+    "static/css/main.71e2ebdc.css",
     "static/js/main.fc76a7ec.js"
   ]
 }
