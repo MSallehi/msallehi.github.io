@@ -1,22 +1,30 @@
 {
   "files": {
-    "main.css": "/static/css/main.71e2ebdc.css",
-    "main.js": "/static/js/main.fc76a7ec.js",
-    "static/media/IRANSansX-MediumD4.woff": "/static/media/IRANSansX-MediumD4.c7cc00424a61def0c40b.woff",
+    "main.css": "/static/css/main.1342c5a6.css",
+    "main.js": "/static/js/main.7201d0ad.js",
+    "static/media/php-geolocation.png": "/static/media/php-geolocation.c9f6ad0ef4ff951606cc.png",
+    "static/media/xpay.png": "/static/media/xpay.0e5d467627a96442956e.png",
+    "static/media/snapp-club.png": "/static/media/snapp-club.70766ed70247241039b3.png",
+    "static/media/sep-plugin.png": "/static/media/sep-plugin.2c56b8d891562128fc62.png",
+    "static/media/domino-plugin.png": "/static/media/domino-plugin.216e25d7ec7d50edd697.png",
+    "static/media/snapp-blog.png": "/static/media/snapp-blog.b8eae9e2da459f6fda0e.png",
+    "static/media/xpay-spin2win.png": "/static/media/xpay-spin2win.9fcdfe79dd4a2c82d49c.png",
+    "static/media/dominopay-plugin.png": "/static/media/dominopay-plugin.4e0bd3ea0110a54bef23.png",
     "static/media/IRANSansX-DemiBoldD4.woff": "/static/media/IRANSansX-DemiBoldD4.efab099398e3975582f2.woff",
     "static/media/IRANSansX-ExtraBlackD4.woff": "/static/media/IRANSansX-ExtraBlackD4.6940affe430ceb0637ab.woff",
+    "static/media/IRANSansXFaNum-MediumD4.woff": "/static/media/IRANSansXFaNum-MediumD4.dac190f58b48445aae2a.woff",
     "static/media/IRANSansX-RegularD4.woff": "/static/media/IRANSansX-RegularD4.7904a1685e41c3b41ee6.woff",
-    "static/media/IRANSansX-MediumD4.woff2": "/static/media/IRANSansX-MediumD4.14dcdb29312f6285f074.woff2",
     "static/media/IRANSansX-DemiBoldD4.woff2": "/static/media/IRANSansX-DemiBoldD4.f697cb4576cfb15b35ca.woff2",
     "static/media/IRANSansX-ExtraBlackD4.woff2": "/static/media/IRANSansX-ExtraBlackD4.a6202fe110d1c3c75efc.woff2",
+    "static/media/IRANSansXFaNum-MediumD4.woff2": "/static/media/IRANSansXFaNum-MediumD4.9f4b0cc92533ded1011d.woff2",
     "static/media/IRANSansX-RegularD4.woff2": "/static/media/IRANSansX-RegularD4.741e24349752d30805fd.woff2",
     "static/media/IRANSansX-BlackD4.woff2": "/static/media/IRANSansX-BlackD4.2190a13f21856da1538a.woff2",
     "index.html": "/index.html",
-    "main.71e2ebdc.css.map": "/static/css/main.71e2ebdc.css.map",
-    "main.fc76a7ec.js.map": "/static/js/main.fc76a7ec.js.map"
+    "main.1342c5a6.css.map": "/static/css/main.1342c5a6.css.map",
+    "main.7201d0ad.js.map": "/static/js/main.7201d0ad.js.map"
   },
   "entrypoints": [
-    "static/css/main.71e2ebdc.css",
-    "static/js/main.fc76a7ec.js"
+    "static/css/main.1342c5a6.css",
+    "static/js/main.7201d0ad.js"
   ]
 }
