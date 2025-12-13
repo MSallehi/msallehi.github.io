@@ -5,7 +5,7 @@ const Hero = () => {
   return (
     <section id="home" className="min-h-screen flex items-center justify-center bg-gradient-to-br from-purple-50 to-indigo-100 pt-16">
       <div className="container mx-auto px-4">
-        <div className="flex flex-col md:flex-row items-center justify-between">
+        <div className="flex flex-col-reverse gap-12 md:flex-row items-center justify-between">
           <div className="md:w-1/2 mb-10 md:mb-0 text-center md:text-right">
             <h1 className="text-4xl md:text-6xl font-bold mb-4">
               <span className="gradient-text">{resumeData.personalInfo.name}</span>

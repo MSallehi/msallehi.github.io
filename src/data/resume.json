@@ -5,7 +5,7 @@
     "title": "Full Stack Developer",
     "email": "mohamad.salehi.dev@gmail.com",
     "phone": "(+98) 9351008714",
-    "address": "تهران، خیابان بختیاری (سی متری جی)، خیابان سادات، خیابان قاسمی، پلاک 16، واحد 3",
+    "address": "تهران، خیابان بختیاری (سی متری جی)",
     "birthDate": "1373/10/01",
     "maritalStatus": "مجرد",
     "militaryStatus": "معاف",
@@ -17,13 +17,28 @@
   },
   "summary": "Full Stack Developer با تجربه ای بیش از 8 سال در توسعه و طراحی وب سایت ها. مسلط به زبان های برنامه نویسی مانند JavaScript، Php، HTML و CSS و دارای تجربه کار با فریمورک های مختلف مانند React ،Laravel و توسعه دهنده وردپرس، توانایی حل مشکلات و بهینه سازی عملکرد در سمت frontend و backend را دارم. علاقمند به یادگیری و استفاده از تکنولوژی های نوین در توسعه نرم افزار.",
   "skills": {
-    "programming": ["PHP", "Laravel", "HTML", "CSS", "JavaScript"],
-    "frameworks": ["VueJs", "ReactJS", "WordPress", "NextJs", "Git"],
-    "databases": ["MySQL"],
-    "tools": ["Tailwind", "Docker"],
-    "other": ["Python", "Django"],
+    "programming": ["PHP", "Python", "Laravel", "HTML", "CSS", "JavaScript"],
+    "frameworks": [
+      "Django",
+      "Laravel",
+      "VueJs",
+      "ReactJS",
+      "WordPress",
+      "NextJs"
+    ],
+    "databases": ["MySQL", "SQLite", "PostgreSQL"],
+    "tools": [
+      "Tailwind",
+      "Docker",
+      "Git",
+      "GitHub",
+      "GitLab",
+      "Composer",
+      "NPM"
+    ],
+    "other": ["Linux", "RESTful APIs", "Agile Methodologies", "Scrum"],
     "languages": {
-      "english": "متوسط"
+      "english": "50%"
     }
   },
   "experience": [
@@ -127,6 +142,11 @@
   ],
   "certificates": [
     {
+      "name": "دوره پایتون مقدماتی",
+      "institution": "مجتمع فنی تهران",
+      "date": "مرداد ۱۴۰۴"
+    },
+    {
       "name": "دوره برنامه نویسی Php",
       "institution": "مجتمع فنی تهران"
     },
@@ -137,11 +157,6 @@
     {
       "name": "دوره ReactJs",
       "institution": "مجتمع فنی تهران"
-    },
-    {
-      "name": "دوره پایتون مقدماتی",
-      "institution": "مجتمع فنی تهران",
-      "date": "مرداد ۱۴۰۴"
     }
   ],
   "projects": [
@@ -149,145 +164,193 @@
       "name": "پکیج تشخیص آی پی",
       "client": "شخصی",
       "description": "A PHP package to restrict access based on user's country/IP location - Works with Laravel, WordPress, and pure PHP",
-      "link": "https://packagist.org/packages/msallehi/php-geolocation"
+      "link": "https://packagist.org/packages/msallehi/php-geolocation",
+      "tags": ["php", "laravel", "wordpress"],
+      "image": "php-geolocation.jpg"
     },
     {
       "name": "صرافی ارز دیجیتال ایکس پی",
       "client": "ایکس پی",
       "description": "توسعه سایت صرافی ارز دیجیتال",
-      "link": "https://xpay.co"
+      "link": "https://xpay.co",
+      "tags": ["wordpress"],
+      "image": "xpay.jpg"
     },
     {
       "name": "طراحی و پیاده سازی کمپین گردونه ایکس پی",
       "client": "ایکس پی",
       "description": "کمپین گردونه شانس برای صرافی ارز دیجیتال ایکس پی",
-      "link": "https://xpay.co/spin2win"
+      "link": "https://xpay.co/spin2win",
+      "tags": ["wordpress", "react"],
+      "image": "xpay-spin2win.jpg"
     },
     {
       "name": "باشگاه رانندگان اسنپ",
       "client": "اسنپ",
       "description": "طراحی و توسعه سایت باشگاه رانندگان اسنپ",
-      "link": "https://club.snapp.ir"
+      "link": "https://club.snapp.ir",
+      "tags": ["wordpress"],
+      "image": "snapp-club.jpg"
     },
     {
       "name": "پرتال پرموکلاب اسنپ",
       "client": "اسنپ",
       "description": "طراحی و پیاده سازی پنل فروشندگان برای پروموترهای اسنپ",
-      "link": "https://club.snapp.ir/promoclub"
+      "link": "https://club.snapp.ir/promoclub",
+      "tags": ["wordpress", "react"],
+      "image": "snapp-promoclub.jpg"
     },
     {
       "name": "طراحی و پیاده سازی بلاگ اسنپ",
       "client": "اسنپ",
       "description": "توسعه بلاگ رسمی اسنپ",
-      "link": "https://snapp.ir/blog"
+      "link": "https://snapp.ir/blog",
+      "tags": ["wordpress"],
+      "image": "snapp-blog.jpg"
     },
     {
-      "name": "طراحی و پیاده سازی پلاگین",
+      "name": "طراحی و پیاده سازی پلاگین بانک سامان",
       "client": "ژاکت",
       "description": "افزونه درگاه پرداخت سامان با همکاری بانک سامان و ژاکت",
-      "link": "https://www.zhaket.com/store/web/sep/products"
+      "link": "https://www.zhaket.com/store/web/sep/products",
+      "tags": ["wordpress", "plugin"],
+      "image": "sep-plugin.jpg"
     },
     {
       "name": "domino افزونه ورود و ثبت نام دومینو | پلاگین",
       "client": "ژاکت",
       "description": "افزونه ورود و ثبت نام دومینو",
-      "link": "https://www.zhaket.com/web/domino-wordpress-plugin"
+      "link": "https://www.zhaket.com/web/domino-wordpress-plugin",
+      "tags": ["wordpress", "plugin"],
+      "image": "domino-plugin.jpg"
     },
     {
       "name": "Domino Pay | افزونه جامع درگاه پرداخت دومینوپی",
       "client": "ژاکت",
       "description": "افزونه جامع درگاه پرداخت",
-      "link": "https://www.zhaket.com/web/doominopay-plugin"
+      "link": "https://www.zhaket.com/web/doominopay-plugin",
+      "tags": ["wordpress", "plugin"],
+      "image": "dominopay-plugin.jpg"
     },
     {
       "name": "z-link افزونه زد لینک | پلاگین لینک ساز",
       "client": "ژاکت",
       "description": "پلاگین لینک ساز",
-      "link": "https://www.zhaket.com/web/z-link-wordpress-plugin"
+      "link": "https://www.zhaket.com/web/z-link-wordpress-plugin",
+      "tags": ["wordpress", "plugin"],
+      "image": "zlink-plugin.jpg"
     },
     {
       "name": "Dominokit | افزونه دومینوکیت",
       "client": "ژاکت",
       "description": "افزونه دومینوکیت",
-      "link": "https://wordpress.org/plugins/dominokit"
+      "link": "https://wordpress.org/plugins/dominokit",
+      "tags": ["wordpress", "plugin"],
+      "image": "dominokit-plugin.jpg"
     },
     {
       "name": "سوفا مبل (لاراول)",
-      "client": "",
+      "client": "سوفا مبل",
       "description": "توسعه سایت با لاراول",
-      "link": "https://sofamobl.com"
+      "link": "https://sofamobl.com",
+      "tags": ["laravel"],
+      "image": "sofamobl.jpg"
     },
     {
       "name": "ماهکس",
-      "client": "",
+      "client": "ماهکس",
       "description": "توسعه سایت",
-      "link": "https://mahex.com"
+      "link": "https://mahex.com",
+      "tags": ["wordpress"],
+      "image": "mahex.jpg"
     },
     {
       "name": "پیتکو",
-      "client": "",
+      "client": "آژانس دیجیتال مارکتینگ آرین",
       "description": "توسعه سایت",
-      "link": "https://pitshco.com"
+      "link": "https://pitshco.com",
+      "tags": ["wordpress"],
+      "image": "pitshco.jpg"
     },
     {
       "name": "healtha",
-      "client": "",
+      "client": "آژانس دیجیتال مارکتینگ آرین",
       "description": "توسعه سایت",
-      "link": "https://healtha.health"
+      "link": "https://healtha.health",
+      "tags": ["wordpress"],
+      "image": "healtha.jpg"
     },
     {
       "name": "کلاسینار",
-      "client": "",
+      "client": "آژانس دیجیتال مارکتینگ آرین",
       "description": "توسعه سایت",
-      "link": "https://classinar.ir"
+      "link": "https://classinar.ir",
+      "tags": ["wordpress"],
+      "image": "classinar.jpg"
     },
     {
       "name": "بافوم",
-      "client": "",
+      "client": "آژانس دیجیتال مارکتینگ آرین",
       "description": "توسعه سایت",
-      "link": "https://baafoam.com"
+      "link": "https://baafoam.com",
+      "tags": ["wordpress"],
+      "image": "baafoam.jpg"
     },
     {
       "name": "دیجی کودک",
-      "client": "",
+      "client": "آژانس دیجیتال مارکتینگ آرین",
       "description": "توسعه سایت",
-      "link": "https://digikodak.com"
+      "link": "https://digikodak.com",
+      "tags": ["wordpress"],
+      "image": "digikodak.jpg"
     },
     {
       "name": "ایران فان",
-      "client": "",
+      "client": "آژانس دیجیتال مارکتینگ آرین",
       "description": "توسعه سایت",
-      "link": "https://www.iran-fun.ir"
+      "link": "https://www.iran-fun.ir",
+      "tags": ["wordpress"],
+      "image": "iran-fun.jpg"
     },
     {
       "name": "خیریه شعف",
-      "client": "",
+      "client": "آژانس دیجیتال مارکتینگ آرین",
       "description": "توسعه سایت",
-      "link": "https://shaaf-charity.ir"
+      "link": "https://shaaf-charity.ir",
+      "tags": ["wordpress"],
+      "image": "shaaf-charity.jpg"
     },
     {
       "name": "Raha Foundation",
-      "client": "",
+      "client": "آژانس دیجیتال مارکتینگ آرین",
       "description": "توسعه سایت",
-      "link": "https://rahafoundation.org"
+      "link": "https://rahafoundation.org",
+      "tags": ["wordpress"],
+      "image": "rahafoundation.jpg"
     },
     {
       "name": "هنگ کنگ فوم",
-      "client": "",
+      "client": "آژانس دیجیتال مارکتینگ آرین",
       "description": "توسعه سایت",
-      "link": "https://hongkongfoam.com"
+      "link": "https://hongkongfoam.com",
+      "tags": ["wordpress"],
+      "image": "hongkongfoam.jpg"
     },
     {
       "name": "آژانس دیجیتال مارکتینگ آرین",
-      "client": "",
+      "client": "آژانس دیجیتال مارکتینگ آرین",
       "description": "طراحی و پیاده سازی وب سایت",
-      "link": "https://arian.agency"
+      "link": "https://arian.agency",
+      "tags": ["wordpress"],
+      "image": "arian-agency.jpg"
     },
     {
       "name": "جمله بازار (لاراول)",
       "client": "",
       "description": "توسعه سایت با لاراول",
-      "link": "https://www.jomlahbazar.com"
+      "link": "https://www.jomlahbazar.com",
+      "tags": ["laravel"],
+      "image": "jomlahbazar.jpg"
     }
   ],
   "honors": [

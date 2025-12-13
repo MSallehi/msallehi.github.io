@@ -35,8 +35,8 @@
 
 @font-face {
   font-family: "Dot4";
-  src: url("./dot4/woff2/IRANSansX-MediumD4.woff2") format("woff2"),
-    url("./dot4/woff/IRANSansX-MediumD4.woff") format("woff");
+  src: url("./dot4/woff2/IRANSansXFaNum-MediumD4.woff2") format("woff2"),
+    url("./dot4/woff/IRANSansXFaNum-MediumD4.woff") format("woff");
   font-weight: 500;
   font-style: normal;
   font-display: swap;

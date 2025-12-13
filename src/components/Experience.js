@@ -16,7 +16,7 @@ const Experience = () => {
             
             {experiences.map((exp, index) => (
               <div key={index} className="timeline-item">
-                <div className="card ml-8">
+                <div className="card">
                   <div className="flex flex-col md:flex-row md:items-center md:justify-between mb-4">
                     <div>
                       <h3 className="text-xl font-bold text-gray-800">{exp.position}</h3>
